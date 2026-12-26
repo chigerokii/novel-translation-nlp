@@ -1,0 +1,6 @@
+nltk
+pymorphy3
+pandas
+matplotlib
+wordcloud
+jupyter
